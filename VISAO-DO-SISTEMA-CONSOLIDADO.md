@@ -1,6 +1,6 @@
-# Visão do Sistema INEMA — documento consolidado
+# Visão do Sistema ARCKHÉ AI — documento consolidado
 
-> **Documento de trabalho, publicado aberto (20/12/2026).** É a base de conhecimento do guia [O que você constrói](https://inematds.github.io/exb-kit/guia/). Números marcados 🟡 ou 🔴 na §3 **não foram auditados** e não devem ser citados como fato; as colunas de 2027 são metas. O catálogo das soluções com os kits está em [CATALOGO.md](CATALOGO.md).
+> **Documento de trabalho, publicado aberto (20/12/2026).** É a base de conhecimento do guia [O que você constrói](https://linnoff88-dev.github.io/arckhe-exb-kit/guia/). Números marcados 🟡 ou 🔴 na §3 **não foram auditados** e não devem ser citados como fato; as colunas de 2027 são metas. O catálogo das soluções com os kits está em [CATALOGO.md](CATALOGO.md).
 
 20/12/2026. Junta os 6 PDFs (IA_2027, Relatório 2026–2027, Soluções 2026–2027, Mapa 2027, Avaliação do plano, Conquistas 2026 / Metas 2027) e o plano anterior da Visão do Sistema. É a base única: as páginas, os relatórios e as visões de cada sistema saem daqui.
 
@@ -15,17 +15,17 @@
 **Os 2 últimos PDFs mostram isso? Só em parte.**
 - **Conquistas §5** lista serviços que o membro pode oferecer, mas de forma **genérica** ("assistente virtual", "automação de processos"). Não cita **nenhum kit real**, não diz o que a pessoa monta, em quanto tempo, nem com o quê.
 - **Conquistas §6** e **Avaliação §4** descrevem o formato (Roadmap, Playbook, Kit, Business Case), mas como promessa ("cada projeto deverá…"), sem um exemplo pronto.
-- **Avaliação §6** dá nota **7/10 para "aplicação para os membros"**, e as três perguntas-piloto medem **o INEMA** (custo por vídeo, falhas resolvidas, troca de motor), não **o que o membro constrói**.
+- **Avaliação §6** dá nota **7/10 para "aplicação para os membros"**, e as três perguntas-piloto medem **o ARCKHÉ AI** (custo por vídeo, falhas resolvidas, troca de motor), não **o que o membro constrói**.
 - **Não aparece:** que já existem **centenas de projetos com guia público** (contagem a auditar) (`github.io/.../guia`) que qualquer pessoa pode abrir e montar.
 
-**Mudança no documento:** o eixo deixa de ser "o que o INEMA tem" e passa a ser **"o que você constrói com isso"**. Os nossos dados viram a **prova** de que funciona, não o assunto.
+**Mudança no documento:** o eixo deixa de ser "o que o ARCKHÉ AI tem" e passa a ser **"o que você constrói com isso"**. Os nossos dados viram a **prova** de que funciona, não o assunto.
 
 Cada área (§5) e cada Visão (§6) passa a responder primeiro:
 1. **O que você constrói:** a coisa concreta, com o kit real e o link.
 2. **Para quem:** você mesmo, a sua empresa ou o seu cliente.
 3. **De onde você parte:** o degrau AL em que precisa estar e o tempo para montar.
 4. **O que entrega e quanto vale:** o resultado e o Business Case.
-5. **Prova:** o INEMA roda isso aqui, e os números mostram.
+5. **Prova:** o ARCKHÉ AI roda isso aqui, e os números mostram.
 
 **Exemplos que já existem (mapa inicial, conferir cada um):**
 
@@ -50,7 +50,7 @@ Cada área (§5) e cada Visão (§6) passa a responder primeiro:
 
 ## 1. A tese, numa frase
 
-> **Você pode construir com IA o que o INEMA já roda aqui:** vigias, agentes, fábricas de vídeo, consultorias e travas, cada um com kit, guia e prova de que funciona. Em 2026 aprendemos a construir sistemas que trabalham sozinhos (AL3–AL5). Em 2027 queremos que eles melhorem sozinhos, de forma controlada (AL6), e que você leve isso para o seu negócio ou para o seu cliente.
+> **Você pode construir com IA o que o ARCKHÉ AI já roda aqui:** vigias, agentes, fábricas de vídeo, consultorias e travas, cada um com kit, guia e prova de que funciona. Em 2026 aprendemos a construir sistemas que trabalham sozinhos (AL3–AL5). Em 2027 queremos que eles melhorem sozinhos, de forma controlada (AL6), e que você leve isso para o seu negócio ou para o seu cliente.
 
 Lema: *Descobrir · Compreender · Experimentar · Construir · Compartilhar.*
 
@@ -59,7 +59,7 @@ Lema: *Descobrir · Compreender · Experimentar · Construir · Compartilhar.*
 | Visão | Pergunta que responde | Usa principalmente |
 |---|---|---|
 | **Interna** | O que temos, como funciona, onde precisamos melhorar? | provas, limites, indicadores, falhas |
-| **Membro INEMA.PRO** | O que posso aprender, construir e oferecer aos meus clientes? | Roadmap, Playbook, Kit, serviços |
+| **Membro ARCKHÉ AI.PRO** | O que posso aprender, construir e oferecer aos meus clientes? | Roadmap, Playbook, Kit, serviços |
 | **Empresarial** | Qual problema resolve, quanto custa, que resultado entrega? | Business Case, custo, retorno |
 
 Fluxo: **ecossistema → coleta de evidências → base validada → as três visões**.
@@ -188,7 +188,7 @@ O planejamento é revisto conforme a tecnologia, os custos e os resultados.
 ## 12. Riscos e ajustes de texto antes de publicar
 
 - **Não prometer o que os dados não mostram:** "100+ vídeos/dia", "Zelador corrige automaticamente" e "EngineBridge alterna fornecedores em produção" precisam de prova ou de outra redação.
-- **As previsões do IA_2027 são de outro autor e especulativas.** Apresentar como previsões dele, com a tabela "previsão × experiência INEMA", e não como resultado do INEMA.
+- **As previsões do IA_2027 são de outro autor e especulativas.** Apresentar como previsões dele, com a tabela "previsão × experiência ARCKHÉ AI", e não como resultado do ARCKHÉ AI.
 - **Contradição de custo:** "tokens" × assinatura (§3).
 - **Visão comercial e automação da atualização** foram as notas mais baixas da Avaliação (6/10). Os blocos Business Case (§6) e o motor de atualização (§9) existem para fechar isso.
 

@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="../../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lo que construyes con IA — soluciones que INEMA ya usa, con guía y kit</title>
-<meta name="description" content="Usa la IA para crear tu asistente, tu sistema de atención, tu fábrica de contenido o tu monitor de rutinas. INEMA ya usa estas soluciones todos los días. Cada una incluye una guía, un kit abierto y una meta para 2027.">
+<title>Lo que construyes con IA — soluciones que ARCKHÉ AI ya usa, con guía y kit</title>
+<meta name="description" content="Usa la IA para crear tu asistente, tu sistema de atención, tu fábrica de contenido o tu monitor de rutinas. ARCKHÉ AI ya usa estas soluciones todos los días. Cada una incluye una guía, un kit abierto y una meta para 2027.">
 <meta property="og:title" content="Lo que construyes con IA: soluciones que ya funcionan, con guía y kit abierto">
-<meta property="og:description" content="Crea lo que INEMA ya usa todos los días y conoce la meta de cada solución para 2027. Gratis en inema.club.">
-<meta property="og:image" content="https://inematds.github.io/exb-kit/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/exb-kit/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/exb-kit/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/exb-kit/guia/es/">
+<meta property="og:description" content="Crea lo que ARCKHÉ AI ya usa todos los días y conoce la meta de cada solución para 2027. Gratis en arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -370,9 +371,7 @@
   <span class="marca">
     <a class="logo" href="#top">🧰 Lo que construyes</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-exb-kit" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones"><a href="#jeitos">Soluciones</a><a href="#importantes">Temas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
@@ -386,7 +385,7 @@
 </h1>
 <p class="lead">Asistentes para empresas, atención al cliente, producción de contenido, supervisión de rutinas y controles para agentes. Con IA puedes crear las soluciones que ya usamos aquí, para usarlas tú o venderlas a un cliente. Cada solución tiene una guía, un kit abierto y una meta para 2027.</p>
 </div>
-<figure class="f2"><img alt="Banner Lo que construyes: soluciones que INEMA ya ejecuta, con guía y kit abierto" height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
+<figure class="f2"><img alt="Banner Lo que construyes: soluciones que ARCKHÉ AI ya ejecuta, con guía y kit abierto" height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copiar la instrucción y empezar</a>
@@ -405,7 +404,7 @@
 
 <section id="resumo"><div class="wrap"><div class="col">
 <p class="kicker">En una frase</p>
-<p class="frase"><strong>Quieres crear con IA algo que funcione de verdad, para usarlo o vendérselo a un cliente.</strong> Esta página reúne lo que el INEMA ya usa en su día a día y lo presenta en cuatro partes:</p>
+<p class="frase"><strong>Quieres crear con IA algo que funcione de verdad, para usarlo o vendérselo a un cliente.</strong> Esta página reúne lo que el ARCKHÉ AI ya usa en su día a día y lo presenta en cuatro partes:</p>
 <ul class="tres-j">
 <li>las soluciones: qué puedes armar hoy, para quién y qué kit incluye cada una;</li>
 <li>las cuatro piezas que acompañan a cada solución: la ruta, el manual, el kit y el plan de negocio;</li>
@@ -489,7 +488,7 @@
 <p class="bom">Hoy tienes un asistente que maneja tus aplicaciones por voz o texto y un agente pequeño que puedes entender por dentro.</p>
 <p>Hover encuentra el botón, verifica la acción y te muestra qué cambió. Agente por peças es un curso con un kit. Cada parte del agente está en un archivo que puedes leer. La meta para 2027 es contar con un empleado digital especializado.</p>
 <p class="analogia">Como en el día a día: le enseñas a un practicante una tarea a la vez hasta que puede hacerla por su cuenta.</p>
-<ul class="chips"><li><a href="https://inematds.github.io/hover/guia/" target="_blank" rel="noopener">Hover</a></li><li><a href="https://inematds.github.io/agente-por-pecas-kit/guia/" target="_blank" rel="noopener">Agente por peças</a></li><li>Para oficinas, pequeñas empresas y uso personal</li></ul>
+<ul class="chips"><li><a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">Hover</a></li><li><a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">Agente por peças</a></li><li>Para oficinas, pequeñas empresas y uso personal</li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -500,7 +499,7 @@
 <p class="bom">Hoy puedes probar tu bot de voz cada vez que haces un cambio.</p>
 <p>El kit lee el guion en voz alta, escucha la respuesta y la compara con la esperada. También explica el motivo de cada falla. Armas el bot y el kit lo pone a prueba. La meta para 2027 es contar con un departamento de atención al cliente inteligente.</p>
 <p class="analogia">Como en el día a día: un cliente incógnito llama a la tienda y anota todo lo que le dicen.</p>
-<ul class="chips"><li><a href="https://inematds.github.io/teste-voz-sozinho/guia/" target="_blank" rel="noopener">Teste de voz sozinho</a></li><li>Para tiendas, clínicas y proveedores de servicios</li></ul>
+<ul class="chips"><li><a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">Teste de voz sozinho</a></li><li>Para tiendas, clínicas y proveedores de servicios</li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -509,9 +508,9 @@
 <p class="num">Solución 3</p>
 <h3>Producción automatizada de contenido</h3>
 <p class="bom">Hoy puedes reunir guion, avatar, narración, edición y publicación en un solo proceso.</p>
-<p>Explicavideos es el proceso que usa INEMA para producir videos con avatar. Por ahora solo funciona en el entorno de INEMA. Para adaptarlo a tus necesidades, necesitas una cuenta en HeyGen (el servicio de avatares se paga por separado) y hacer algunos ajustes. El kit de alertas meteorológicas crea un video corto con un mapa, narración y la fuente en pantalla. La meta para 2027 es tener una agencia casi totalmente automatizada.</p>
+<p>Explicavideos es el proceso que usa ARCKHÉ AI para producir videos con avatar. Por ahora solo funciona en el entorno de ARCKHÉ AI. Para adaptarlo a tus necesidades, necesitas una cuenta en HeyGen (el servicio de avatares se paga por separado) y hacer algunos ajustes. El kit de alertas meteorológicas crea un video corto con un mapa, narración y la fuente en pantalla. La meta para 2027 es tener una agencia casi totalmente automatizada.</p>
 <p class="analogia">Como en el día a día: en la cocina de un restaurante, cada estación se encarga de una parte y el plato sale listo al final.</p>
-<ul class="chips"><li><a href="https://inematds.github.io/explicavideos/guia/" target="_blank" rel="noopener">Explicavideos</a></li><li><a href="https://inematds.github.io/eventosextremospub/guia/" target="_blank" rel="noopener">Video a partir de una alerta meteorológica</a></li><li>Para creadores, marcas y medios locales</li></ul>
+<ul class="chips"><li><a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">Explicavideos</a></li><li><a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">Video a partir de una alerta meteorológica</a></li><li>Para creadores, marcas y medios locales</li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -522,7 +521,7 @@
 <p class="bom">Hoy puedes extraer el texto principal de páginas públicas para que tu IA lo lea.</p>
 <p>Página limpa separa el contenido de los menús y avisos. Te entrega el texto con sus títulos y enlaces. Así empieza el monitoreo. La IA se concentra en el contenido de la página de la competencia. La meta para 2027 es contar con inteligencia estratégica.</p>
 <p class="analogia">Como en el día a día: del periódico recortas solo la noticia y dejas los anuncios en la página.</p>
-<ul class="chips"><li><a href="https://inematds.github.io/pagina-limpa/guia/" target="_blank" rel="noopener">Página limpa</a></li><li>Para comercios, equipos de marketing y consultores</li></ul>
+<ul class="chips"><li><a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">Página limpa</a></li><li>Para comercios, equipos de marketing y consultores</li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -533,7 +532,7 @@
 <p class="bom">Hoy tienes una IA que consulta la fuente oficial y cita el artículo correspondiente.</p>
 <p>Acervo da Reforma reúne el texto oficial de la reforma tributaria sobre el consumo. Lo presenta limpio y dividido en secciones. Un programa vuelve a consultar la fuente todos los días. La meta para 2027 es analizar oportunidades de forma continua.</p>
 <p class="analogia">Como en el día a día: antes de responder, un colega abre el código en la página correcta.</p>
-<ul class="chips"><li><a href="https://inematds.github.io/acervo-reforma/guia/" target="_blank" rel="noopener">Acervo da Reforma Tributária</a></li><li>Para contadores, abogados y despachos</li></ul>
+<ul class="chips"><li><a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">Acervo da Reforma Tributária</a></li><li>Para contadores, abogados y despachos</li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -544,7 +543,7 @@
 <p class="bom">Hoy hay una ronda cada madrugada y una lista semanal de mejoras.</p>
 <p>Zelador revisa qué falló en tus automatizaciones y reúne cada semana las mejoras que vale la pena hacer. Detecta los problemas y propone mejoras. Decides qué corregir y lo haces con tu IA. La meta para 2027 es anticipar las fallas y eliminar las que se repiten.</p>
 <p class="analogia">Como en el día a día: el encargado del edificio hace su ronda de madrugada, anota que se quemó un foco y le deja una nota al administrador.</p>
-<ul class="chips"><li><a href="https://inematds.github.io/zelador/guia/" target="_blank" rel="noopener">Zelador</a></li><li>Para quienes ya dejan robots y agentes trabajando</li></ul>
+<ul class="chips"><li><a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">Zelador</a></li><li>Para quienes ya dejan robots y agentes trabajando</li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -555,7 +554,7 @@
 <p class="bom">Hoy puedes armar aplicaciones con piezas intercambiables y guardar rutinas de IA para volver a usarlas.</p>
 <p>Refaz por módulos compara proyectos pieza por pieza y te muestra cómo cambiar una parte por separado. Fluxo salvo detecta qué se repite en tus sesiones con agentes y te propone una instrucción lista para usar. La meta para 2027 es tener aplicaciones que se mantengan con poca intervención.</p>
 <p class="analogia">Como en el día a día: con una toma de corriente estándar, basta con enchufar el aparato nuevo.</p>
-<ul class="chips"><li><a href="https://inematds.github.io/refaz-por-modulos/guia/" target="_blank" rel="noopener">Refaz por módulos</a></li><li><a href="https://inematds.github.io/fluxo-salvo/guia/" target="_blank" rel="noopener">Fluxo salvo</a></li><li>Para trabajadores independientes y empresas de software</li></ul>
+<ul class="chips"><li><a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">Refaz por módulos</a></li><li><a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">Fluxo salvo</a></li><li>Para trabajadores independientes y empresas de software</li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -566,7 +565,7 @@
 <p class="bom">Hoy puedes elegir el motor de IA para cada etapa y una alternativa para cuando se agote la cuota.</p>
 <p>En EngineBridge defines los motores y la alternativa permitida. El programa aplica una regla para elegir. Hoy funciona en tu computadora y la integración con los sistemas reales sigue pendiente. La meta para 2027 es optimizar el costo y la calidad de forma automática.</p>
 <p class="analogia">Como en el día a día: el generador del hospital se activa cuando se corta la luz, según la regla que se definió de antemano.</p>
-<ul class="chips"><li><a href="https://inematds.github.io/enginebridge/guia/" target="_blank" rel="noopener">EngineBridge</a></li><li>Para quienes usan bots y rutinas con Claude y Codex</li></ul>
+<ul class="chips"><li><a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">EngineBridge</a></li><li>Para quienes usan bots y rutinas con Claude y Codex</li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -577,7 +576,7 @@
 <p class="bom">Hoy los controles intervienen antes de que el agente actúe. Decides qué acciones apruebas.</p>
 <p>Portão das 5 perguntas indica si hay que CONTINUAR, PREGUNTAR o DETENER al agente antes de su próxima acción. Freio do agente hace una pausa antes del siguiente clic. Controle AL6 simula los controles de una IA que intenta mejorarse a sí misma. La meta para 2027 es realizar operaciones autónomas con límites claros.</p>
 <p class="analogia">Como en el día a día: con una tarjeta que tiene límite, una compra pequeña pasa y una grande te pide la clave.</p>
-<ul class="chips"><li><a href="https://inematds.github.io/portao-5-perguntas/guia/" target="_blank" rel="noopener">Portão das 5 perguntas</a></li><li><a href="https://inematds.github.io/freio-do-agente/guia/" target="_blank" rel="noopener">Freio do agente</a></li><li><a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">Controle AL6</a></li><li>Para empresas que quieren delegar tareas a sus agentes</li></ul>
+<ul class="chips"><li><a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">Portão das 5 perguntas</a></li><li><a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">Freio do agente</a></li><li><a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">Controle AL6</a></li><li>Para empresas que quieren delegar tareas a sus agentes</li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -588,7 +587,7 @@
 <p class="bom">Hoy puedes cobrar por el diagnóstico, entregar el plan en un máximo de 1 hora y capacitar al equipo del cliente.</p>
 <p>Consultoria evolução te da los pasos, los formularios y las frases listas para atender a empresas y enseñarles a resolver sus propios problemas. El kit de la agencia de publicidad digital muestra cómo funciona un negocio con límites de gasto. Por ahora funciona solo en simulación. La meta para 2027 es dar seguimiento continuo y capacitar a quienes gestionan agentes.</p>
 <p class="analogia">Como en el día a día: un entrenador personal arma el plan y le enseña a su cliente a entrenar por su cuenta.</p>
-<ul class="chips"><li><a href="https://inematds.github.io/consultoria-evolucao/guia/" target="_blank" rel="noopener">Consultoria evolução</a></li><li><a href="https://inematds.github.io/agencia-japa/guia/" target="_blank" rel="noopener">Agencia de publicidad digital con controles de gasto</a></li><li>Para quienes quieren ganarse la vida atendiendo a empresas</li></ul>
+<ul class="chips"><li><a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">Consultoria evolução</a></li><li><a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">Agencia de publicidad digital con controles de gasto</a></li><li>Para quienes quieren ganarse la vida atendiendo a empresas</li></ul>
 </div>
 </article>
 </div>
@@ -598,7 +597,7 @@
 <tbody>
 <tr><th>Asistente virtual</th><td>empleado digital especializado</td><td>funciona</td></tr>
 <tr><th>Atención al cliente</th><td>departamento de atención al cliente inteligente</td><td>funciona en modo simulado y en modo real</td></tr>
-<tr><th>Contenido</th><td>agencia casi totalmente automatizada</td><td>por ahora solo funciona en INEMA; adaptarlo requiere una cuenta de pago en HeyGen y algunos ajustes</td></tr>
+<tr><th>Contenido</th><td>agencia casi totalmente automatizada</td><td>por ahora solo funciona en ARCKHÉ AI; adaptarlo requiere una cuenta de pago en HeyGen y algunos ajustes</td></tr>
 <tr><th>Monitoreo</th><td>inteligencia estratégica</td><td>funciona</td></tr>
 <tr><th>Investigación</th><td>análisis continuo de oportunidades</td><td>funciona</td></tr>
 <tr><th>Rutinas que se supervisan solas</th><td>anticipar fallas</td><td>funciona, detecta problemas y propone mejoras</td></tr>
@@ -616,7 +615,7 @@
 <h2>Tres preguntas antes de elegir</h2>
 <div class="questao">
 <h3 class="q-tit"><span>1</span>¿En qué escalón estoy y qué puedo construir ahí?</h3>
-<p class="sub">La escala va de AL1 a AL6. AL significa nivel de autonomía e indica cuánto trabajo le dejas a la IA. Junto a cada escalón puedes ver el avance actual del INEMA.</p>
+<p class="sub">La escala va de AL1 a AL6. AL significa nivel de autonomía e indica cuánto trabajo le dejas a la IA. Junto a cada escalón puedes ver el avance actual del ARCKHÉ AI.</p>
 <ol class="escada">
 <li><b>AL1</b><span class="d">Conocer: entender qué hace la IA.</span><span class="st ok">Consolidado</span></li>
 <li><b>AL2</b><span class="d">Usar: conversar y producir con IA.</span><span class="st ok">Consolidado</span></li>
@@ -625,7 +624,7 @@
 <li><b>AL5</b><span class="d">Autonomía: el sistema funciona solo todos los días.</span><span class="st op">En expansión</span></li>
 <li><b>AL6</b><span class="d">Mejorar por sí solo: el sistema prueba, compara y mejora.</span><span class="st pq">Investigación</span></li>
 </ol>
-<p class="medido">Responde las preguntas de <a href="https://inematds.github.io/visao-al6/guia/" target="_blank" rel="noopener">Visión AL6</a> para descubrir en qué escalón estás.</p>
+<p class="medido">Responde las preguntas de <a href="https://linnoff88-dev.github.io/arckhe-exb-kit/guia/" target="_blank" rel="noopener">Visión AL6</a> para descubrir en qué escalón estás.</p>
 <p class="analogia"><b>Como en el día a día:</b> sacar la licencia de conducir. Primero manejas con un instructor al lado. Después sales solo a la carretera.</p>
 </div>
 <div class="questao">
@@ -647,7 +646,7 @@
 <h3 style="margin-top:28px">Tendencias de 2027 que ya probamos aquí</h3>
 <div class="tabela-wrap">
 <table class="tabela">
-<thead><tr><th>Tendencia para 2027</th><th>Lo que ya funciona en el INEMA</th></tr></thead>
+<thead><tr><th>Tendencia para 2027</th><th>Lo que ya funciona en el ARCKHÉ AI</th></tr></thead>
 <tbody>
 <tr><th>Empleados digitales</th><td>agentes con responsabilidades específicas</td></tr>
 <tr><th>Agentes que funcionan de forma continua</th><td>rutinas que siguen desde donde se quedaron</td></tr>
@@ -734,13 +733,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
 </div>
-<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/exb-kit (el README, el CATALOGO.md y el VISAO-DO-SISTEMA-CONSOLIDADO.md). Luego hazme hasta 5 preguntas sencillas, una por vez. Pregúntame qué quiero construir, para quién (para mí, para mi empresa o para un cliente), qué hago hoy con IA y qué computadora tengo. A partir de mis respuestas, dime en qué nivel estoy en la escala de AL1 a AL6 y cuál de las 10 soluciones del catálogo debo montar primero. Incluye los enlaces a su guía y a su kit. Dime también qué hace hoy ese kit, qué funciones todavía no ofrece, cuáles son simulaciones y qué necesito tener. No instales ni cambies nada en mi computadora hasta que te diga que sí. Si te digo que sí, lee el README del kit elegido y guíame paso a paso, empezando por el primero.</pre>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/linnoff88-dev/arckhe-exb-kit (el README, el CATALOGO.md y el VISAO-DO-SISTEMA-CONSOLIDADO.md). Luego hazme hasta 5 preguntas sencillas, una por vez. Pregúntame qué quiero construir, para quién (para mí, para mi empresa o para un cliente), qué hago hoy con IA y qué computadora tengo. A partir de mis respuestas, dime en qué nivel estoy en la escala de AL1 a AL6 y cuál de las 10 soluciones del catálogo debo montar primero. Incluye los enlaces a su guía y a su kit. Dime también qué hace hoy ese kit, qué funciones todavía no ofrece, cuáles son simulaciones y qué necesito tener. No instales ni cambies nada en mi computadora hasta que te diga que sí. Si te digo que sí, lee el README del kit elegido y guíame paso a paso, empezando por el primero.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>¿Solo quieres entender cómo funciona, sin instalar nada?</h3><p class="mut">Lee esta página y abre la guía de la solución que te llamó la atención. Cada guía te explica cómo funciona la solución sin que tengas que instalar nada.</p></div>
-<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No hay un instalador. Este kit reúne información y cada solución tiene su propio repositorio. El repositorio de este kit está en <a href="https://github.com/inematds/exb-kit" target="_blank" rel="noopener">github.com/inematds/exb-kit</a>.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">El catálogo con los enlaces a cada kit está en <a href="https://github.com/inematds/exb-kit/blob/main/CATALOGO.md" target="_blank" rel="noopener">CATALOGO.md</a> (en portugués) y los detalles están en el <a href="https://github.com/inematds/exb-kit/blob/main/README.es.md" target="_blank" rel="noopener">README</a>.</p></div>
+<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No hay un instalador. Este kit reúne información y cada solución tiene su propio repositorio. El repositorio de este kit está en <a href="https://github.com/linnoff88-dev/arckhe-exb-kit" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-exb-kit</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">El catálogo con los enlaces a cada kit está en <a href="https://github.com/linnoff88-dev/arckhe-exb-kit/blob/main/CATALOGO.md" target="_blank" rel="noopener">CATALOGO.md</a> (en portugués) y los detalles están en el <a href="https://github.com/linnoff88-dev/arckhe-exb-kit/blob/main/README.es.md" target="_blank" rel="noopener">README</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -762,7 +761,7 @@
 <div class="numero"><b>16</b><span>kits con un repositorio público en GitHub. Hay uno o más por solución. Los verificamos el 20 de diciembre de 2026.</span></div>
 <div class="numero"><b>3 de 16</b><span>kits que por ahora solo funcionan en simulación o tienen pendiente la integración real. Son Controle AL6, la agencia de publicidad digital y EngineBridge.</span></div>
 </div>
-<p class="sub" style="font-size:.93rem">El 20 de diciembre de 2026 consultamos la página de cada guía y el README de cada kit. Las metas de 2027 provienen de los informes de INEMA.PRO "Logros de 2026 / Metas de 2027" y "Evaluación de la visión del sistema".</p>
+<p class="sub" style="font-size:.93rem">El 20 de diciembre de 2026 consultamos la página de cada guía y el README de cada kit. Las metas de 2027 provienen de los informes de ARCKHÉ AI.PRO "Logros de 2026 / Metas de 2027" y "Evaluación de la visión del sistema".</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -778,18 +777,18 @@
 
 <section class="fecho"><div class="wrap">
 <h2>¿Cuál de estas soluciones armarías primero?</h2>
-<p>El kit "Lo que construyes" es gratis en inema.club, directo en internet. Cada solución te lleva a su guía y a su kit.</p>
+<p>El kit "Lo que construyes" es gratis en arckhe, directo en internet. Cada solución te lleva a su guía y a su kit.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar la instrucción</a></div>
-<p class="tresv"><a href="https://github.com/inematds/exb-kit/blob/main/CATALOGO.md" target="_blank" rel="noopener">Catálogo (en portugués)</a><a href="https://github.com/inematds/exb-kit/blob/main/VISAO-DO-SISTEMA-CONSOLIDADO.md" target="_blank" rel="noopener">La base completa (en portugués)</a><a href="https://github.com/inematds/exb-kit" target="_blank" rel="noopener">El kit en GitHub</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-exb-kit/blob/main/CATALOGO.md" target="_blank" rel="noopener">Catálogo (en portugués)</a><a href="https://github.com/linnoff88-dev/arckhe-exb-kit/blob/main/VISAO-DO-SISTEMA-CONSOLIDADO.md" target="_blank" rel="noopener">La base completa (en portugués)</a><a href="https://github.com/linnoff88-dev/arckhe-exb-kit" target="_blank" rel="noopener">El kit en GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>Lo que construyes · kit de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/exb-kit" target="_blank" rel="noopener">GitHub</a>
+    <span>Lo que construyes · kit de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-exb-kit" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-exb-kit" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>
